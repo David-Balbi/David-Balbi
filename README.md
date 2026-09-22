@@ -3,7 +3,7 @@
 **Profesor de Informática & Desarrollador Web Full Stack**  
 📍 Tandil, Buenos Aires, Argentina
 
-Apasionado por la tecnología, el desarrollo de software y la educación. Me dedico a implementar soluciones dinámicas en aplicaciones web y a enseñar programación e innovación tecnológica en nivel secundario e terciario.
+Apasionado por la tecnología, el desarrollo de software y la educación. Me dedico a implementar soluciones dinámicas en aplicaciones web y a enseñar programación e innovación tecnológica en nivel secundario .
 
 ---
 
