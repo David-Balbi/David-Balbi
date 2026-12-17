@@ -23,7 +23,7 @@ Combino el desarrollo de software con la experiencia docente para construir solu
 | **Portfolio profesional** | Sitio personal interactivo desarrollado con React y Vite. Presentación, trayectoria, tecnologías y proyectos. | [Ver portfolio](https://david-balbi.github.io/porfolio/) · [Código](https://github.com/David-Balbi/porfolio) |
 | **HubCourse** | Plataforma educativa Full Stack con cursos, evaluaciones, certificados verificables e integración de inteligencia artificial. | [Ver plataforma](https://hubcourse.com.ar) |
 | **PizzerIA** | Sistema Full Stack de pedidos con TypeScript, Node.js, MongoDB y agentes de OpenAI. | [Repositorio](https://github.com/David-Balbi/PizzerIA) |
-| **Notar** | Sistema de gestión y seguimiento educativo. | |
+| **Notar** | Sistema de gestión y seguimiento de trayectorias escolares. | [EduTrack — Proyecto en GitHub](https://github.com/orgs/3roTECDA2026/projects/4) (privado) |
 | **Sababook** | Plataforma digital de lectura y gestión educativa. | |
 | **CRUD Tasks** | Aplicación Full Stack de gestión de tareas. | |
 | **Aplicación del clima** | Consulta meteorológica mediante APIs. | [Ver aplicación](https://david-balbi.github.io/clima/) |
