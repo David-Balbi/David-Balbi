@@ -1,478 +1,87 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
 <title id="title">David Balbi — Full Stack Developer</title>
-<desc id="desc">Red neuronal animada de borde a borde en azul y violeta, con pulsos luminosos y títulos profesionales alternados.</desc>
+<desc id="desc">Encabezado azul oscuro con circuitos luminosos animados detrás del nombre y títulos con efecto de escritura.</desc>
 <defs>
-<linearGradient id="space" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#050b1c"/><stop offset=".55" stop-color="#081027"/><stop offset="1" stop-color="#100c29"/></linearGradient>
-<radialGradient id="cyan"><stop stop-color="#0891b2" stop-opacity=".23"/><stop offset="1" stop-color="#0891b2" stop-opacity="0"/></radialGradient>
-<radialGradient id="purple"><stop stop-color="#7c3aed" stop-opacity=".23"/><stop offset="1" stop-color="#7c3aed" stop-opacity="0"/></radialGradient>
-<radialGradient id="veil"><stop stop-color="#060c1e" stop-opacity=".55"/><stop offset=".58" stop-color="#060c1e" stop-opacity=".29"/><stop offset="1" stop-color="#060c1e" stop-opacity="0"/></radialGradient>
-<linearGradient id="accent"><stop stop-color="#22d3ee"/><stop offset="1" stop-color="#a78bfa"/></linearGradient>
-<filter id="glow"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-<clipPath id="frame"><rect width="1200" height="440" rx="20"/></clipPath>
-<clipPath id="roleclip0"><rect x="450" y="205" width="300" height="40"><animate attributeName="width" values="0;300;300;0;0" keyTimes="0;0.055;0.185;0.2;1" dur="25s" begin="0s" repeatCount="indefinite"/></rect></clipPath>
-<clipPath id="roleclip1"><rect x="477.5" y="205" width="245" height="40"><animate attributeName="width" values="0;245;245;0;0" keyTimes="0;0.055;0.185;0.2;1" dur="25s" begin="5s" repeatCount="indefinite"/></rect></clipPath>
-<clipPath id="roleclip2"><rect x="433.5" y="205" width="333" height="40"><animate attributeName="width" values="0;333;333;0;0" keyTimes="0;0.055;0.185;0.2;1" dur="25s" begin="10s" repeatCount="indefinite"/></rect></clipPath>
-<clipPath id="roleclip3"><rect x="446.5" y="205" width="307" height="40"><animate attributeName="width" values="0;307;307;0;0" keyTimes="0;0.055;0.185;0.2;1" dur="25s" begin="15s" repeatCount="indefinite"/></rect></clipPath>
-<clipPath id="roleclip4"><rect x="440" y="205" width="320" height="40"><animate attributeName="width" values="0;320;320;0;0" keyTimes="0;0.055;0.185;0.2;1" dur="25s" begin="20s" repeatCount="indefinite"/></rect></clipPath>
+  <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#071426"/><stop offset=".55" stop-color="#101b36"/><stop offset="1" stop-color="#102d40"/></linearGradient>
+  <radialGradient id="halo"><stop stop-color="#29c9e8" stop-opacity=".18"/><stop offset="1" stop-color="#29c9e8" stop-opacity="0"/></radialGradient>
+  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#6b9dce" stroke-opacity=".09"/></pattern>
+  <linearGradient id="accent"><stop stop-color="#2dd4bf"/><stop offset="1" stop-color="#60a5fa"/></linearGradient>
+  <filter id="glow"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <clipPath id="clip"><rect width="1200" height="340" rx="20"/></clipPath>
+  <clipPath id="typing0"><rect x="458.5" y="198" width="283" height="40"><animate attributeName="width" values="0;283;283;0;0" keyTimes="0;0.06;0.185;0.20;1" dur="25s" begin="0s" repeatCount="indefinite"/></rect></clipPath>
+  <clipPath id="typing1"><rect x="479" y="198" width="242" height="40"><animate attributeName="width" values="0;242;242;0;0" keyTimes="0;0.06;0.185;0.20;1" dur="25s" begin="5s" repeatCount="indefinite"/></rect></clipPath>
+  <clipPath id="typing2"><rect x="437.5" y="198" width="325" height="40"><animate attributeName="width" values="0;325;325;0;0" keyTimes="0;0.06;0.185;0.20;1" dur="25s" begin="10s" repeatCount="indefinite"/></rect></clipPath>
+  <clipPath id="typing3"><rect x="451.5" y="198" width="297" height="40"><animate attributeName="width" values="0;297;297;0;0" keyTimes="0;0.06;0.185;0.20;1" dur="25s" begin="15s" repeatCount="indefinite"/></rect></clipPath>
+  <clipPath id="typing4"><rect x="437.5" y="198" width="325" height="40"><animate attributeName="width" values="0;325;325;0;0" keyTimes="0;0.06;0.185;0.20;1" dur="25s" begin="20s" repeatCount="indefinite"/></rect></clipPath>
 </defs>
 <style>
-.signal{fill:none;stroke:#67e8f9;stroke-width:2;stroke-linecap:round;stroke-dasharray:4 96;animation:travel 4s linear infinite;filter:url(#glow)}
-.violet{stroke:#c4b5fd}
-.neuron{fill:#57dff6;filter:url(#glow);animation:pulse 4s ease-in-out infinite}
-.purple{fill:#b99bff}
-.aura{animation:breathe 7s ease-in-out infinite}
-.static-role{display:none}
-@keyframes travel{from{stroke-dashoffset:5}to{stroke-dashoffset:-95}}
-@keyframes pulse{0%,100%{opacity:.38}50%{opacity:1}}
-@keyframes breathe{0%,100%{opacity:.55}50%{opacity:1}}
-@media(prefers-reduced-motion:reduce){.signal,.neuron,.aura{animation:none}.role{display:none}.static-role{display:inline}}
+  .trace { fill:none; stroke:#4285a9; stroke-width:1.5; opacity:.50; stroke-linejoin:round }
+  .signal {fill:none;stroke-width:2.5;stroke-linecap:round;stroke-dasharray:28 570;animation:flow 8s linear infinite;filter:url(#glow)}
+  .s2{animation-delay:-3s;animation-duration:10s}.s3{animation-delay:-5s;animation-duration:7s}.s4{animation-delay:-2s;animation-duration:12s}
+  .node {fill:#65e0ef;animation:pulse 4s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+  .n2 {animation-delay:-1.3s} .n3{animation-delay:-2.7s}
+  .halo {animation:breathe 7s ease-in-out infinite}
+  @keyframes flow {to {stroke-dashoffset:-598}}
+  @keyframes pulse {0%,100%{opacity:.35}50%{opacity:1}}
+  @keyframes breathe {0%,100%{opacity:.55}50%{opacity:1}}
+  @media (prefers-reduced-motion: reduce){.signal,.node,.halo{animation:none}}
+  .typing-static{display:none}
+  @media (prefers-reduced-motion: reduce){.typing-role{display:none}.typing-static{display:inline}}
 </style>
-<g clip-path="url(#frame)">
-<rect width="1200" height="440" fill="url(#space)"/>
-<ellipse class="aura" cx="190" cy="160" rx="420" ry="335" fill="url(#cyan)"/>
-<ellipse class="aura" cx="1010" cy="270" rx="450" ry="330" fill="url(#purple)"/>
-<g fill="none" stroke-width="1"><path d="M4,46L91,33" stroke="#a78bfa" stroke-opacity="0.29"/>
-<path d="M4,46L11,107" stroke="#67cfea" stroke-opacity="0.35"/>
-<path d="M4,46L97,143" stroke="#67cfea" stroke-opacity="0.18"/>
-<path d="M91,33L162,30" stroke="#67cfea" stroke-opacity="0.33"/>
-<path d="M91,33L11,107" stroke="#a78bfa" stroke-opacity="0.24"/>
-<path d="M91,33L97,143" stroke="#67cfea" stroke-opacity="0.23"/>
-<path d="M91,33L168,140" stroke="#67cfea" stroke-opacity="0.18"/>
-<path d="M162,30L238,14" stroke="#67cfea" stroke-opacity="0.31"/>
-<path d="M162,30L97,143" stroke="#a78bfa" stroke-opacity="0.19"/>
-<path d="M162,30L168,140" stroke="#67cfea" stroke-opacity="0.23"/>
-<path d="M162,30L242,103" stroke="#67cfea" stroke-opacity="0.24"/>
-<path d="M238,14L305,20" stroke="#67cfea" stroke-opacity="0.34"/>
-<path d="M238,14L242,103" stroke="#a78bfa" stroke-opacity="0.29"/>
-<path d="M305,20L421,18" stroke="#67cfea" stroke-opacity="0.22"/>
-<path d="M305,20L242,103" stroke="#67cfea" stroke-opacity="0.25"/>
-<path d="M305,20L337,118" stroke="#67cfea" stroke-opacity="0.25"/>
-<path d="M305,20L406,103" stroke="#a78bfa" stroke-opacity="0.18"/>
-<path d="M421,18L491,30" stroke="#67cfea" stroke-opacity="0.33"/>
-<path d="M421,18L538,30" stroke="#67cfea" stroke-opacity="0.22"/>
-<path d="M421,18L337,118" stroke="#67cfea" stroke-opacity="0.19"/>
-<path d="M421,18L406,103" stroke="#a78bfa" stroke-opacity="0.29"/>
-<path d="M421,18L501,128" stroke="#67cfea" stroke-opacity="0.17"/>
-<path d="M491,30L538,30" stroke="#67cfea" stroke-opacity="0.39"/>
-<path d="M491,30L617,42" stroke="#67cfea" stroke-opacity="0.19"/>
-<path d="M491,30L406,103" stroke="#a78bfa" stroke-opacity="0.23"/>
-<path d="M491,30L501,128" stroke="#67cfea" stroke-opacity="0.26"/>
-<path d="M491,30L556,103" stroke="#67cfea" stroke-opacity="0.26"/>
-<path d="M538,30L617,42" stroke="#67cfea" stroke-opacity="0.31"/>
-<path d="M538,30L501,128" stroke="#a78bfa" stroke-opacity="0.25"/>
-<path d="M538,30L556,103" stroke="#67cfea" stroke-opacity="0.32"/>
-<path d="M538,30L637,115" stroke="#67cfea" stroke-opacity="0.19"/>
-<path d="M617,42L734,4" stroke="#67cfea" stroke-opacity="0.20"/>
-<path d="M617,42L556,103" stroke="#a78bfa" stroke-opacity="0.29"/>
-<path d="M617,42L637,115" stroke="#67cfea" stroke-opacity="0.32"/>
-<path d="M617,42L701,107" stroke="#67cfea" stroke-opacity="0.24"/>
-<path d="M734,4L805,8" stroke="#67cfea" stroke-opacity="0.33"/>
-<path d="M734,4L861,46" stroke="#a78bfa" stroke-opacity="0.18"/>
-<path d="M734,4L701,107" stroke="#67cfea" stroke-opacity="0.24"/>
-<path d="M805,8L861,46" stroke="#67cfea" stroke-opacity="0.34"/>
-<path d="M805,8L940,32" stroke="#67cfea" stroke-opacity="0.17"/>
-<path d="M805,8L805,137" stroke="#a78bfa" stroke-opacity="0.19"/>
-<path d="M805,8L865,122" stroke="#67cfea" stroke-opacity="0.19"/>
-<path d="M861,46L940,32" stroke="#67cfea" stroke-opacity="0.31"/>
-<path d="M861,46L805,137" stroke="#67cfea" stroke-opacity="0.24"/>
-<path d="M861,46L865,122" stroke="#a78bfa" stroke-opacity="0.32"/>
-<path d="M861,46L934,126" stroke="#67cfea" stroke-opacity="0.24"/>
-<path d="M940,32L1030,17" stroke="#67cfea" stroke-opacity="0.28"/>
-<path d="M940,32L865,122" stroke="#67cfea" stroke-opacity="0.22"/>
-<path d="M940,32L934,126" stroke="#a78bfa" stroke-opacity="0.27"/>
-<path d="M940,32L1033,109" stroke="#67cfea" stroke-opacity="0.21"/>
-<path d="M1030,17L1097,41" stroke="#67cfea" stroke-opacity="0.33"/>
-<path d="M1030,17L1033,109" stroke="#67cfea" stroke-opacity="0.28"/>
-<path d="M1030,17L1100,120" stroke="#a78bfa" stroke-opacity="0.20"/>
-<path d="M1097,41L1202,47" stroke="#67cfea" stroke-opacity="0.25"/>
-<path d="M1097,41L1033,109" stroke="#67cfea" stroke-opacity="0.27"/>
-<path d="M1097,41L1100,120" stroke="#67cfea" stroke-opacity="0.31"/>
-<path d="M1097,41L1193,113" stroke="#a78bfa" stroke-opacity="0.21"/>
-<path d="M1202,47L1100,120" stroke="#67cfea" stroke-opacity="0.20"/>
-<path d="M1202,47L1193,113" stroke="#67cfea" stroke-opacity="0.34"/>
-<path d="M11,107L97,143" stroke="#67cfea" stroke-opacity="0.28"/>
-<path d="M11,107L13,214" stroke="#a78bfa" stroke-opacity="0.24"/>
-<path d="M11,107L69,219" stroke="#67cfea" stroke-opacity="0.20"/>
-<path d="M97,143L168,140" stroke="#67cfea" stroke-opacity="0.33"/>
-<path d="M97,143L13,214" stroke="#67cfea" stroke-opacity="0.23"/>
-<path d="M97,143L69,219" stroke="#a78bfa" stroke-opacity="0.30"/>
-<path d="M97,143L179,236" stroke="#67cfea" stroke-opacity="0.20"/>
-<path d="M168,140L242,103" stroke="#67cfea" stroke-opacity="0.30"/>
-<path d="M168,140L69,219" stroke="#67cfea" stroke-opacity="0.19"/>
-<path d="M168,140L179,236" stroke="#a78bfa" stroke-opacity="0.27"/>
-<path d="M168,140L249,203" stroke="#67cfea" stroke-opacity="0.25"/>
-<path d="M242,103L337,118" stroke="#67cfea" stroke-opacity="0.27"/>
-<path d="M242,103L249,203" stroke="#67cfea" stroke-opacity="0.26"/>
-<path d="M242,103L320,204" stroke="#a78bfa" stroke-opacity="0.19"/>
-<path d="M337,118L406,103" stroke="#67cfea" stroke-opacity="0.33"/>
-<path d="M337,118L249,203" stroke="#67cfea" stroke-opacity="0.20"/>
-<path d="M337,118L320,204" stroke="#67cfea" stroke-opacity="0.29"/>
-<path d="M337,118L403,241" stroke="#a78bfa" stroke-opacity="0.16"/>
-<path d="M406,103L501,128" stroke="#67cfea" stroke-opacity="0.26"/>
-<path d="M406,103L320,204" stroke="#67cfea" stroke-opacity="0.18"/>
-<path d="M406,103L403,241" stroke="#67cfea" stroke-opacity="0.17"/>
-<path d="M501,128L556,103" stroke="#a78bfa" stroke-opacity="0.35"/>
-<path d="M501,128L637,115" stroke="#67cfea" stroke-opacity="0.17"/>
-<path d="M501,128L490,232" stroke="#67cfea" stroke-opacity="0.25"/>
-<path d="M501,128L565,207" stroke="#67cfea" stroke-opacity="0.25"/>
-<path d="M556,103L637,115" stroke="#a78bfa" stroke-opacity="0.30"/>
-<path d="M556,103L565,207" stroke="#67cfea" stroke-opacity="0.25"/>
-<path d="M637,115L701,107" stroke="#67cfea" stroke-opacity="0.34"/>
-<path d="M637,115L565,207" stroke="#67cfea" stroke-opacity="0.22"/>
-<path d="M637,115L655,230" stroke="#a78bfa" stroke-opacity="0.22"/>
-<path d="M637,115L700,215" stroke="#67cfea" stroke-opacity="0.22"/>
-<path d="M701,107L805,137" stroke="#67cfea" stroke-opacity="0.24"/>
-<path d="M701,107L655,230" stroke="#67cfea" stroke-opacity="0.18"/>
-<path d="M701,107L700,215" stroke="#a78bfa" stroke-opacity="0.24"/>
-<path d="M805,137L865,122" stroke="#67cfea" stroke-opacity="0.35"/>
-<path d="M805,137L934,126" stroke="#67cfea" stroke-opacity="0.19"/>
-<path d="M805,137L700,215" stroke="#67cfea" stroke-opacity="0.18"/>
-<path d="M805,137L798,232" stroke="#a78bfa" stroke-opacity="0.27"/>
-<path d="M805,137L871,232" stroke="#67cfea" stroke-opacity="0.22"/>
-<path d="M865,122L934,126" stroke="#67cfea" stroke-opacity="0.33"/>
-<path d="M865,122L798,232" stroke="#67cfea" stroke-opacity="0.19"/>
-<path d="M865,122L871,232" stroke="#a78bfa" stroke-opacity="0.23"/>
-<path d="M865,122L938,227" stroke="#67cfea" stroke-opacity="0.19"/>
-<path d="M934,126L1033,109" stroke="#67cfea" stroke-opacity="0.26"/>
-<path d="M934,126L871,232" stroke="#67cfea" stroke-opacity="0.20"/>
-<path d="M934,126L938,227" stroke="#a78bfa" stroke-opacity="0.26"/>
-<path d="M934,126L1029,205" stroke="#67cfea" stroke-opacity="0.20"/>
-<path d="M1033,109L1100,120" stroke="#67cfea" stroke-opacity="0.34"/>
-<path d="M1033,109L1029,205" stroke="#67cfea" stroke-opacity="0.27"/>
-<path d="M1033,109L1089,213" stroke="#a78bfa" stroke-opacity="0.22"/>
-<path d="M1100,120L1193,113" stroke="#67cfea" stroke-opacity="0.28"/>
-<path d="M1100,120L1029,205" stroke="#67cfea" stroke-opacity="0.23"/>
-<path d="M1100,120L1089,213" stroke="#67cfea" stroke-opacity="0.27"/>
-<path d="M1100,120L1160,227" stroke="#a78bfa" stroke-opacity="0.20"/>
-<path d="M1193,113L1160,227" stroke="#67cfea" stroke-opacity="0.21"/>
-<path d="M13,214L69,219" stroke="#67cfea" stroke-opacity="0.36"/>
-<path d="M13,214L8,305" stroke="#67cfea" stroke-opacity="0.28"/>
-<path d="M13,214L100,311" stroke="#a78bfa" stroke-opacity="0.19"/>
-<path d="M69,219L179,236" stroke="#67cfea" stroke-opacity="0.23"/>
-<path d="M69,219L8,305" stroke="#67cfea" stroke-opacity="0.25"/>
-<path d="M69,219L100,311" stroke="#67cfea" stroke-opacity="0.27"/>
-<path d="M179,236L249,203" stroke="#a78bfa" stroke-opacity="0.31"/>
-<path d="M179,236L100,311" stroke="#67cfea" stroke-opacity="0.24"/>
-<path d="M179,236L188,304" stroke="#67cfea" stroke-opacity="0.33"/>
-<path d="M179,236L252,338" stroke="#67cfea" stroke-opacity="0.20"/>
-<path d="M249,203L320,204" stroke="#a78bfa" stroke-opacity="0.33"/>
-<path d="M249,203L188,304" stroke="#67cfea" stroke-opacity="0.22"/>
-<path d="M249,203L252,338" stroke="#67cfea" stroke-opacity="0.17"/>
-<path d="M249,203L321,303" stroke="#67cfea" stroke-opacity="0.20"/>
-<path d="M320,204L403,241" stroke="#a78bfa" stroke-opacity="0.28"/>
-<path d="M320,204L321,303" stroke="#67cfea" stroke-opacity="0.26"/>
-<path d="M403,241L490,232" stroke="#67cfea" stroke-opacity="0.29"/>
-<path d="M403,241L321,303" stroke="#67cfea" stroke-opacity="0.25"/>
-<path d="M403,241L398,327" stroke="#a78bfa" stroke-opacity="0.29"/>
-<path d="M403,241L500,323" stroke="#67cfea" stroke-opacity="0.19"/>
-<path d="M490,232L565,207" stroke="#67cfea" stroke-opacity="0.31"/>
-<path d="M490,232L398,327" stroke="#67cfea" stroke-opacity="0.18"/>
-<path d="M490,232L500,323" stroke="#a78bfa" stroke-opacity="0.28"/>
-<path d="M490,232L543,319" stroke="#67cfea" stroke-opacity="0.25"/>
-<path d="M565,207L655,230" stroke="#67cfea" stroke-opacity="0.28"/>
-<path d="M565,207L700,215" stroke="#67cfea" stroke-opacity="0.17"/>
-<path d="M565,207L500,323" stroke="#a78bfa" stroke-opacity="0.18"/>
-<path d="M565,207L543,319" stroke="#67cfea" stroke-opacity="0.22"/>
-<path d="M565,207L624,305" stroke="#67cfea" stroke-opacity="0.22"/>
-<path d="M655,230L700,215" stroke="#67cfea" stroke-opacity="0.39"/>
-<path d="M655,230L624,305" stroke="#a78bfa" stroke-opacity="0.30"/>
-<path d="M655,230L720,329" stroke="#67cfea" stroke-opacity="0.21"/>
-<path d="M700,215L798,232" stroke="#67cfea" stroke-opacity="0.26"/>
-<path d="M700,215L624,305" stroke="#67cfea" stroke-opacity="0.22"/>
-<path d="M700,215L720,329" stroke="#a78bfa" stroke-opacity="0.22"/>
-<path d="M700,215L781,319" stroke="#67cfea" stroke-opacity="0.18"/>
-<path d="M798,232L871,232" stroke="#67cfea" stroke-opacity="0.32"/>
-<path d="M798,232L938,227" stroke="#67cfea" stroke-opacity="0.16"/>
-<path d="M798,232L720,329" stroke="#a78bfa" stroke-opacity="0.20"/>
-<path d="M798,232L781,319" stroke="#67cfea" stroke-opacity="0.29"/>
-<path d="M798,232L892,321" stroke="#67cfea" stroke-opacity="0.19"/>
-<path d="M871,232L938,227" stroke="#67cfea" stroke-opacity="0.34"/>
-<path d="M871,232L781,319" stroke="#a78bfa" stroke-opacity="0.20"/>
-<path d="M871,232L892,321" stroke="#67cfea" stroke-opacity="0.28"/>
-<path d="M871,232L958,339" stroke="#67cfea" stroke-opacity="0.17"/>
-<path d="M938,227L1029,205" stroke="#67cfea" stroke-opacity="0.27"/>
-<path d="M938,227L892,321" stroke="#a78bfa" stroke-opacity="0.25"/>
-<path d="M938,227L958,339" stroke="#67cfea" stroke-opacity="0.23"/>
-<path d="M938,227L1034,307" stroke="#67cfea" stroke-opacity="0.20"/>
-<path d="M1029,205L1089,213" stroke="#67cfea" stroke-opacity="0.35"/>
-<path d="M1029,205L1160,227" stroke="#a78bfa" stroke-opacity="0.18"/>
-<path d="M1029,205L1034,307" stroke="#67cfea" stroke-opacity="0.25"/>
-<path d="M1029,205L1117,312" stroke="#67cfea" stroke-opacity="0.17"/>
-<path d="M1089,213L1160,227" stroke="#67cfea" stroke-opacity="0.33"/>
-<path d="M1089,213L1034,307" stroke="#a78bfa" stroke-opacity="0.24"/>
-<path d="M1089,213L1117,312" stroke="#67cfea" stroke-opacity="0.25"/>
-<path d="M1160,227L1117,312" stroke="#67cfea" stroke-opacity="0.27"/>
-<path d="M1160,227L1179,332" stroke="#67cfea" stroke-opacity="0.24"/>
-<path d="M8,305L100,311" stroke="#a78bfa" stroke-opacity="0.28"/>
-<path d="M8,305L31,420" stroke="#67cfea" stroke-opacity="0.22"/>
-<path d="M8,305L79,396" stroke="#67cfea" stroke-opacity="0.22"/>
-<path d="M100,311L188,304" stroke="#67cfea" stroke-opacity="0.29"/>
-<path d="M100,311L31,420" stroke="#a78bfa" stroke-opacity="0.19"/>
-<path d="M100,311L79,396" stroke="#67cfea" stroke-opacity="0.29"/>
-<path d="M100,311L149,399" stroke="#67cfea" stroke-opacity="0.26"/>
-<path d="M188,304L252,338" stroke="#67cfea" stroke-opacity="0.33"/>
-<path d="M188,304L321,303" stroke="#a78bfa" stroke-opacity="0.18"/>
-<path d="M188,304L149,399" stroke="#67cfea" stroke-opacity="0.25"/>
-<path d="M188,304L268,405" stroke="#67cfea" stroke-opacity="0.19"/>
-<path d="M252,338L321,303" stroke="#67cfea" stroke-opacity="0.31"/>
-<path d="M252,338L149,399" stroke="#a78bfa" stroke-opacity="0.21"/>
-<path d="M252,338L268,405" stroke="#67cfea" stroke-opacity="0.33"/>
-<path d="M252,338L332,417" stroke="#67cfea" stroke-opacity="0.23"/>
-<path d="M321,303L398,327" stroke="#67cfea" stroke-opacity="0.31"/>
-<path d="M321,303L268,405" stroke="#a78bfa" stroke-opacity="0.22"/>
-<path d="M321,303L332,417" stroke="#67cfea" stroke-opacity="0.22"/>
-<path d="M398,327L500,323" stroke="#67cfea" stroke-opacity="0.25"/>
-<path d="M398,327L332,417" stroke="#67cfea" stroke-opacity="0.23"/>
-<path d="M398,327L406,417" stroke="#a78bfa" stroke-opacity="0.28"/>
-<path d="M398,327L471,403" stroke="#67cfea" stroke-opacity="0.25"/>
-<path d="M500,323L543,319" stroke="#67cfea" stroke-opacity="0.40"/>
-<path d="M500,323L624,305" stroke="#67cfea" stroke-opacity="0.20"/>
-<path d="M500,323L406,417" stroke="#a78bfa" stroke-opacity="0.18"/>
-<path d="M500,323L471,403" stroke="#67cfea" stroke-opacity="0.29"/>
-<path d="M500,323L571,436" stroke="#67cfea" stroke-opacity="0.18"/>
-<path d="M543,319L624,305" stroke="#67cfea" stroke-opacity="0.30"/>
-<path d="M543,319L471,403" stroke="#a78bfa" stroke-opacity="0.23"/>
-<path d="M543,319L571,436" stroke="#67cfea" stroke-opacity="0.21"/>
-<path d="M543,319L632,396" stroke="#67cfea" stroke-opacity="0.22"/>
-<path d="M624,305L720,329" stroke="#67cfea" stroke-opacity="0.26"/>
-<path d="M624,305L632,396" stroke="#a78bfa" stroke-opacity="0.28"/>
-<path d="M624,305L709,408" stroke="#67cfea" stroke-opacity="0.18"/>
-<path d="M720,329L781,319" stroke="#67cfea" stroke-opacity="0.35"/>
-<path d="M720,329L632,396" stroke="#67cfea" stroke-opacity="0.23"/>
-<path d="M720,329L709,408" stroke="#a78bfa" stroke-opacity="0.31"/>
-<path d="M720,329L779,408" stroke="#67cfea" stroke-opacity="0.26"/>
-<path d="M781,319L892,321" stroke="#67cfea" stroke-opacity="0.23"/>
-<path d="M781,319L709,408" stroke="#67cfea" stroke-opacity="0.22"/>
-<path d="M781,319L779,408" stroke="#a78bfa" stroke-opacity="0.29"/>
-<path d="M781,319L865,425" stroke="#67cfea" stroke-opacity="0.17"/>
-<path d="M892,321L958,339" stroke="#67cfea" stroke-opacity="0.34"/>
-<path d="M892,321L865,425" stroke="#67cfea" stroke-opacity="0.24"/>
-<path d="M892,321L954,415" stroke="#a78bfa" stroke-opacity="0.23"/>
-<path d="M958,339L1034,307" stroke="#67cfea" stroke-opacity="0.30"/>
-<path d="M958,339L865,425" stroke="#67cfea" stroke-opacity="0.19"/>
-<path d="M958,339L954,415" stroke="#67cfea" stroke-opacity="0.32"/>
-<path d="M958,339L1006,410" stroke="#a78bfa" stroke-opacity="0.29"/>
-<path d="M1034,307L1117,312" stroke="#67cfea" stroke-opacity="0.30"/>
-<path d="M1034,307L954,415" stroke="#67cfea" stroke-opacity="0.18"/>
-<path d="M1034,307L1006,410" stroke="#67cfea" stroke-opacity="0.24"/>
-<path d="M1034,307L1090,410" stroke="#a78bfa" stroke-opacity="0.22"/>
-<path d="M1117,312L1179,332" stroke="#67cfea" stroke-opacity="0.34"/>
-<path d="M1117,312L1090,410" stroke="#67cfea" stroke-opacity="0.25"/>
-<path d="M1117,312L1176,412" stroke="#67cfea" stroke-opacity="0.22"/>
-<path d="M1179,332L1090,410" stroke="#a78bfa" stroke-opacity="0.21"/>
-<path d="M1179,332L1176,412" stroke="#67cfea" stroke-opacity="0.31"/>
-<path d="M31,420L79,396" stroke="#67cfea" stroke-opacity="0.37"/>
-<path d="M31,420L149,399" stroke="#67cfea" stroke-opacity="0.21"/>
-<path d="M79,396L149,399" stroke="#a78bfa" stroke-opacity="0.33"/>
-<path d="M149,399L268,405" stroke="#67cfea" stroke-opacity="0.21"/>
-<path d="M268,405L332,417" stroke="#67cfea" stroke-opacity="0.34"/>
-<path d="M268,405L406,417" stroke="#67cfea" stroke-opacity="0.17"/>
-<path d="M332,417L406,417" stroke="#a78bfa" stroke-opacity="0.32"/>
-<path d="M332,417L471,403" stroke="#67cfea" stroke-opacity="0.16"/>
-<path d="M406,417L471,403" stroke="#67cfea" stroke-opacity="0.34"/>
-<path d="M471,403L571,436" stroke="#67cfea" stroke-opacity="0.25"/>
-<path d="M571,436L632,396" stroke="#a78bfa" stroke-opacity="0.32"/>
-<path d="M571,436L709,408" stroke="#67cfea" stroke-opacity="0.16"/>
-<path d="M632,396L709,408" stroke="#67cfea" stroke-opacity="0.31"/>
-<path d="M709,408L779,408" stroke="#67cfea" stroke-opacity="0.33"/>
-<path d="M779,408L865,425" stroke="#a78bfa" stroke-opacity="0.29"/>
-<path d="M865,425L954,415" stroke="#67cfea" stroke-opacity="0.28"/>
-<path d="M954,415L1006,410" stroke="#67cfea" stroke-opacity="0.37"/>
-<path d="M954,415L1090,410" stroke="#67cfea" stroke-opacity="0.17"/>
-<path d="M1006,410L1090,410" stroke="#a78bfa" stroke-opacity="0.30"/>
-<path d="M1090,410L1176,412" stroke="#67cfea" stroke-opacity="0.29"/></g>
-<g><path class="signal violet" d="M4,46L91,33" pathLength="100" style="animation-delay:-0.84s;animation-duration:3.27s"/>
-<path class="signal " d="M91,33L162,30" pathLength="100" style="animation-delay:-0.32s;animation-duration:5.25s"/>
-<path class="signal " d="M91,33L168,140" pathLength="100" style="animation-delay:-0.15s;animation-duration:3.62s"/>
-<path class="signal violet" d="M162,30L168,140" pathLength="100" style="animation-delay:-1.38s;animation-duration:5.09s"/>
-<path class="signal " d="M238,14L242,103" pathLength="100" style="animation-delay:-1.54s;animation-duration:2.53s"/>
-<path class="signal " d="M305,20L337,118" pathLength="100" style="animation-delay:-4.55s;animation-duration:4.41s"/>
-<path class="signal violet" d="M421,18L538,30" pathLength="100" style="animation-delay:-4.31s;animation-duration:4.28s"/>
-<path class="signal " d="M421,18L501,128" pathLength="100" style="animation-delay:-4.95s;animation-duration:2.85s"/>
-<path class="signal " d="M491,30L406,103" pathLength="100" style="animation-delay:-5.20s;animation-duration:2.42s"/>
-<path class="signal violet" d="M538,30L617,42" pathLength="100" style="animation-delay:-1.23s;animation-duration:3.44s"/>
-<path class="signal " d="M538,30L637,115" pathLength="100" style="animation-delay:-3.64s;animation-duration:3.28s"/>
-<path class="signal " d="M617,42L637,115" pathLength="100" style="animation-delay:-5.23s;animation-duration:5.15s"/>
-<path class="signal violet" d="M734,4L861,46" pathLength="100" style="animation-delay:-5.60s;animation-duration:3.16s"/>
-<path class="signal " d="M805,8L940,32" pathLength="100" style="animation-delay:-3.03s;animation-duration:4.03s"/>
-<path class="signal " d="M861,46L940,32" pathLength="100" style="animation-delay:-5.48s;animation-duration:5.29s"/>
-<path class="signal violet" d="M861,46L934,126" pathLength="100" style="animation-delay:-3.53s;animation-duration:3.45s"/>
-<path class="signal " d="M940,32L934,126" pathLength="100" style="animation-delay:-5.02s;animation-duration:3.52s"/>
-<path class="signal " d="M1030,17L1033,109" pathLength="100" style="animation-delay:-0.41s;animation-duration:3.03s"/>
-<path class="signal violet" d="M1097,41L1033,109" pathLength="100" style="animation-delay:-3.68s;animation-duration:4.89s"/>
-<path class="signal " d="M1202,47L1100,120" pathLength="100" style="animation-delay:-4.58s;animation-duration:4.83s"/>
-<path class="signal " d="M11,107L13,214" pathLength="100" style="animation-delay:-4.46s;animation-duration:4.09s"/>
-<path class="signal violet" d="M97,143L13,214" pathLength="100" style="animation-delay:-5.88s;animation-duration:4.39s"/>
-<path class="signal " d="M168,140L242,103" pathLength="100" style="animation-delay:-2.72s;animation-duration:3.91s"/>
-<path class="signal " d="M168,140L249,203" pathLength="100" style="animation-delay:-0.28s;animation-duration:3.09s"/>
-<path class="signal violet" d="M242,103L320,204" pathLength="100" style="animation-delay:-4.74s;animation-duration:4.70s"/>
-<path class="signal " d="M337,118L320,204" pathLength="100" style="animation-delay:-4.21s;animation-duration:3.48s"/>
-<path class="signal " d="M406,103L320,204" pathLength="100" style="animation-delay:-4.80s;animation-duration:2.98s"/>
-<path class="signal violet" d="M501,128L637,115" pathLength="100" style="animation-delay:-3.35s;animation-duration:2.13s"/>
-<path class="signal " d="M556,103L637,115" pathLength="100" style="animation-delay:-0.44s;animation-duration:4.12s"/>
-<path class="signal " d="M637,115L565,207" pathLength="100" style="animation-delay:-0.49s;animation-duration:3.54s"/>
-<path class="signal violet" d="M701,107L805,137" pathLength="100" style="animation-delay:-1.67s;animation-duration:3.35s"/>
-<path class="signal " d="M805,137L865,122" pathLength="100" style="animation-delay:-4.77s;animation-duration:3.63s"/>
-<path class="signal " d="M805,137L798,232" pathLength="100" style="animation-delay:-2.78s;animation-duration:5.98s"/>
-<path class="signal violet" d="M865,122L798,232" pathLength="100" style="animation-delay:-4.02s;animation-duration:4.49s"/>
-<path class="signal " d="M934,126L1033,109" pathLength="100" style="animation-delay:-1.48s;animation-duration:2.98s"/>
-<path class="signal " d="M934,126L1029,205" pathLength="100" style="animation-delay:-5.22s;animation-duration:2.86s"/>
-<path class="signal violet" d="M1033,109L1089,213" pathLength="100" style="animation-delay:-1.28s;animation-duration:3.00s"/>
-<path class="signal " d="M1100,120L1089,213" pathLength="100" style="animation-delay:-2.18s;animation-duration:3.90s"/>
-<path class="signal " d="M13,214L69,219" pathLength="100" style="animation-delay:-0.38s;animation-duration:2.83s"/>
-<path class="signal violet" d="M69,219L179,236" pathLength="100" style="animation-delay:-0.26s;animation-duration:4.88s"/>
-<path class="signal " d="M179,236L249,203" pathLength="100" style="animation-delay:-2.40s;animation-duration:3.42s"/>
-<path class="signal " d="M179,236L252,338" pathLength="100" style="animation-delay:-2.09s;animation-duration:2.28s"/>
-<path class="signal violet" d="M249,203L252,338" pathLength="100" style="animation-delay:-1.05s;animation-duration:3.47s"/>
-<path class="signal " d="M320,204L321,303" pathLength="100" style="animation-delay:-3.49s;animation-duration:4.90s"/>
-<path class="signal " d="M403,241L398,327" pathLength="100" style="animation-delay:-0.99s;animation-duration:3.71s"/>
-<path class="signal violet" d="M490,232L398,327" pathLength="100" style="animation-delay:-2.15s;animation-duration:4.55s"/>
-<path class="signal " d="M565,207L655,230" pathLength="100" style="animation-delay:-0.14s;animation-duration:3.87s"/>
-<path class="signal " d="M565,207L543,319" pathLength="100" style="animation-delay:-5.54s;animation-duration:4.87s"/>
-<path class="signal violet" d="M655,230L624,305" pathLength="100" style="animation-delay:-4.62s;animation-duration:3.48s"/>
-<path class="signal " d="M700,215L624,305" pathLength="100" style="animation-delay:-1.50s;animation-duration:5.82s"/>
-<path class="signal " d="M798,232L871,232" pathLength="100" style="animation-delay:-4.52s;animation-duration:2.47s"/>
-<path class="signal violet" d="M798,232L781,319" pathLength="100" style="animation-delay:-0.95s;animation-duration:2.44s"/>
-<path class="signal " d="M871,232L781,319" pathLength="100" style="animation-delay:-2.79s;animation-duration:2.71s"/>
-<path class="signal " d="M938,227L1029,205" pathLength="100" style="animation-delay:-5.30s;animation-duration:5.41s"/>
-<path class="signal violet" d="M938,227L1034,307" pathLength="100" style="animation-delay:-4.41s;animation-duration:4.52s"/>
-<path class="signal " d="M1029,205L1034,307" pathLength="100" style="animation-delay:-4.88s;animation-duration:4.03s"/>
-<path class="signal " d="M1089,213L1034,307" pathLength="100" style="animation-delay:-1.04s;animation-duration:5.19s"/>
-<path class="signal violet" d="M1160,227L1179,332" pathLength="100" style="animation-delay:-1.95s;animation-duration:5.08s"/>
-<path class="signal " d="M8,305L79,396" pathLength="100" style="animation-delay:-5.47s;animation-duration:3.63s"/>
-<path class="signal " d="M100,311L79,396" pathLength="100" style="animation-delay:-5.77s;animation-duration:2.24s"/>
-<path class="signal violet" d="M188,304L321,303" pathLength="100" style="animation-delay:-5.91s;animation-duration:4.19s"/>
-<path class="signal " d="M252,338L321,303" pathLength="100" style="animation-delay:-2.12s;animation-duration:3.55s"/>
-<path class="signal " d="M252,338L332,417" pathLength="100" style="animation-delay:-5.63s;animation-duration:5.62s"/>
-<path class="signal violet" d="M321,303L332,417" pathLength="100" style="animation-delay:-3.82s;animation-duration:5.49s"/>
-<path class="signal " d="M398,327L406,417" pathLength="100" style="animation-delay:-2.77s;animation-duration:2.43s"/>
-<path class="signal " d="M500,323L624,305" pathLength="100" style="animation-delay:-1.69s;animation-duration:3.28s"/>
-<path class="signal violet" d="M500,323L571,436" pathLength="100" style="animation-delay:-0.94s;animation-duration:2.53s"/>
-<path class="signal " d="M543,319L571,436" pathLength="100" style="animation-delay:-3.36s;animation-duration:3.89s"/>
-<path class="signal " d="M624,305L632,396" pathLength="100" style="animation-delay:-4.53s;animation-duration:2.28s"/>
-<path class="signal violet" d="M720,329L632,396" pathLength="100" style="animation-delay:-0.56s;animation-duration:5.43s"/>
-<path class="signal " d="M781,319L892,321" pathLength="100" style="animation-delay:-2.15s;animation-duration:5.02s"/>
-<path class="signal " d="M781,319L865,425" pathLength="100" style="animation-delay:-1.11s;animation-duration:3.35s"/>
-<path class="signal violet" d="M892,321L954,415" pathLength="100" style="animation-delay:-3.25s;animation-duration:2.18s"/>
-<path class="signal " d="M958,339L954,415" pathLength="100" style="animation-delay:-5.36s;animation-duration:5.15s"/>
-<path class="signal " d="M1034,307L954,415" pathLength="100" style="animation-delay:-2.31s;animation-duration:4.89s"/>
-<path class="signal violet" d="M1117,312L1179,332" pathLength="100" style="animation-delay:-0.28s;animation-duration:4.02s"/>
-<path class="signal " d="M1179,332L1090,410" pathLength="100" style="animation-delay:-4.60s;animation-duration:3.36s"/>
-<path class="signal " d="M31,420L149,399" pathLength="100" style="animation-delay:-3.94s;animation-duration:3.11s"/>
-<path class="signal violet" d="M268,405L332,417" pathLength="100" style="animation-delay:-3.09s;animation-duration:3.91s"/>
-<path class="signal " d="M332,417L471,403" pathLength="100" style="animation-delay:-2.56s;animation-duration:2.88s"/>
-<path class="signal " d="M571,436L632,396" pathLength="100" style="animation-delay:-1.18s;animation-duration:2.78s"/>
-<path class="signal violet" d="M709,408L779,408" pathLength="100" style="animation-delay:-1.88s;animation-duration:5.19s"/>
-<path class="signal " d="M954,415L1006,410" pathLength="100" style="animation-delay:-4.13s;animation-duration:4.87s"/>
-<path class="signal " d="M1090,410L1176,412" pathLength="100" style="animation-delay:-2.04s;animation-duration:4.61s"/></g>
-<g><circle cx="4" cy="46" r="2.5" class="neuron purple" style="animation-delay:-3.17s;animation-duration:4.72s"/>
-<circle cx="91" cy="33" r="2.2" class="neuron " style="animation-delay:-0.51s;animation-duration:3.41s"/>
-<circle cx="162" cy="30" r="1.7" class="neuron " style="animation-delay:-2.12s;animation-duration:5.21s"/>
-<circle cx="238" cy="14" r="2.4" class="neuron " style="animation-delay:-3.27s;animation-duration:5.08s"/>
-<circle cx="305" cy="20" r="2.7" class="neuron purple" style="animation-delay:-3.57s;animation-duration:4.60s"/>
-<circle cx="421" cy="18" r="3.5" class="neuron " style="animation-delay:-1.56s;animation-duration:4.40s"/>
-<circle cx="491" cy="30" r="3.0" class="neuron " style="animation-delay:-0.71s;animation-duration:3.94s"/>
-<circle cx="538" cy="30" r="2.3" class="neuron " style="animation-delay:-2.05s;animation-duration:5.38s"/>
-<circle cx="617" cy="42" r="2.0" class="neuron purple" style="animation-delay:-0.78s;animation-duration:3.47s"/>
-<circle cx="734" cy="4" r="2.9" class="neuron " style="animation-delay:-1.75s;animation-duration:4.38s"/>
-<circle cx="805" cy="8" r="2.8" class="neuron " style="animation-delay:-3.78s;animation-duration:3.47s"/>
-<circle cx="861" cy="46" r="1.8" class="neuron " style="animation-delay:-2.46s;animation-duration:5.59s"/>
-<circle cx="940" cy="32" r="3.0" class="neuron purple" style="animation-delay:-2.35s;animation-duration:3.03s"/>
-<circle cx="1030" cy="17" r="3.0" class="neuron " style="animation-delay:-3.89s;animation-duration:4.45s"/>
-<circle cx="1097" cy="41" r="2.4" class="neuron " style="animation-delay:-3.13s;animation-duration:5.82s"/>
-<circle cx="1202" cy="47" r="3.1" class="neuron " style="animation-delay:-0.35s;animation-duration:3.79s"/>
-<circle cx="11" cy="107" r="1.7" class="neuron purple" style="animation-delay:-2.96s;animation-duration:3.68s"/>
-<circle cx="97" cy="143" r="2.0" class="neuron " style="animation-delay:-2.76s;animation-duration:5.57s"/>
-<circle cx="168" cy="140" r="1.7" class="neuron " style="animation-delay:-2.16s;animation-duration:5.60s"/>
-<circle cx="242" cy="103" r="2.9" class="neuron " style="animation-delay:-0.78s;animation-duration:5.45s"/>
-<circle cx="337" cy="118" r="1.6" class="neuron purple" style="animation-delay:-2.23s;animation-duration:3.27s"/>
-<circle cx="406" cy="103" r="2.8" class="neuron " style="animation-delay:-0.93s;animation-duration:3.47s"/>
-<circle cx="501" cy="128" r="1.7" class="neuron " style="animation-delay:-0.30s;animation-duration:5.45s"/>
-<circle cx="556" cy="103" r="3.6" class="neuron " style="animation-delay:-1.46s;animation-duration:5.75s"/>
-<circle cx="637" cy="115" r="3.3" class="neuron purple" style="animation-delay:-1.64s;animation-duration:3.68s"/>
-<circle cx="701" cy="107" r="2.9" class="neuron " style="animation-delay:-1.80s;animation-duration:4.81s"/>
-<circle cx="805" cy="137" r="1.5" class="neuron " style="animation-delay:-0.53s;animation-duration:3.18s"/>
-<circle cx="865" cy="122" r="3.1" class="neuron " style="animation-delay:-1.41s;animation-duration:5.05s"/>
-<circle cx="934" cy="126" r="3.5" class="neuron purple" style="animation-delay:-0.78s;animation-duration:3.99s"/>
-<circle cx="1033" cy="109" r="1.8" class="neuron " style="animation-delay:-3.86s;animation-duration:4.46s"/>
-<circle cx="1100" cy="120" r="3.3" class="neuron " style="animation-delay:-0.29s;animation-duration:4.54s"/>
-<circle cx="1193" cy="113" r="2.1" class="neuron " style="animation-delay:-2.89s;animation-duration:3.55s"/>
-<circle cx="13" cy="214" r="1.6" class="neuron purple" style="animation-delay:-0.85s;animation-duration:4.39s"/>
-<circle cx="69" cy="219" r="2.3" class="neuron " style="animation-delay:-0.29s;animation-duration:5.07s"/>
-<circle cx="179" cy="236" r="3.5" class="neuron " style="animation-delay:-1.58s;animation-duration:4.72s"/>
-<circle cx="249" cy="203" r="2.7" class="neuron " style="animation-delay:-2.52s;animation-duration:5.13s"/>
-<circle cx="320" cy="204" r="1.6" class="neuron purple" style="animation-delay:-3.33s;animation-duration:5.79s"/>
-<circle cx="403" cy="241" r="1.8" class="neuron " style="animation-delay:-3.66s;animation-duration:3.68s"/>
-<circle cx="490" cy="232" r="3.1" class="neuron " style="animation-delay:-0.25s;animation-duration:4.54s"/>
-<circle cx="565" cy="207" r="3.0" class="neuron " style="animation-delay:-3.74s;animation-duration:3.41s"/>
-<circle cx="655" cy="230" r="2.0" class="neuron purple" style="animation-delay:-4.00s;animation-duration:5.04s"/>
-<circle cx="700" cy="215" r="2.9" class="neuron " style="animation-delay:-0.06s;animation-duration:5.68s"/>
-<circle cx="798" cy="232" r="3.2" class="neuron " style="animation-delay:-2.69s;animation-duration:4.30s"/>
-<circle cx="871" cy="232" r="2.9" class="neuron " style="animation-delay:-2.46s;animation-duration:3.95s"/>
-<circle cx="938" cy="227" r="2.7" class="neuron purple" style="animation-delay:-2.16s;animation-duration:3.92s"/>
-<circle cx="1029" cy="205" r="3.2" class="neuron " style="animation-delay:-0.31s;animation-duration:5.82s"/>
-<circle cx="1089" cy="213" r="1.7" class="neuron " style="animation-delay:-1.61s;animation-duration:5.35s"/>
-<circle cx="1160" cy="227" r="1.7" class="neuron " style="animation-delay:-1.95s;animation-duration:4.67s"/>
-<circle cx="8" cy="305" r="3.1" class="neuron purple" style="animation-delay:-1.10s;animation-duration:4.81s"/>
-<circle cx="100" cy="311" r="3.2" class="neuron " style="animation-delay:-0.56s;animation-duration:5.50s"/>
-<circle cx="188" cy="304" r="2.5" class="neuron " style="animation-delay:-3.17s;animation-duration:4.30s"/>
-<circle cx="252" cy="338" r="2.5" class="neuron " style="animation-delay:-1.05s;animation-duration:3.46s"/>
-<circle cx="321" cy="303" r="2.0" class="neuron purple" style="animation-delay:-3.83s;animation-duration:4.97s"/>
-<circle cx="398" cy="327" r="2.3" class="neuron " style="animation-delay:-0.05s;animation-duration:3.20s"/>
-<circle cx="500" cy="323" r="2.4" class="neuron " style="animation-delay:-1.34s;animation-duration:3.98s"/>
-<circle cx="543" cy="319" r="3.0" class="neuron " style="animation-delay:-3.54s;animation-duration:5.96s"/>
-<circle cx="624" cy="305" r="2.6" class="neuron purple" style="animation-delay:-0.04s;animation-duration:4.59s"/>
-<circle cx="720" cy="329" r="1.9" class="neuron " style="animation-delay:-0.15s;animation-duration:3.11s"/>
-<circle cx="781" cy="319" r="2.1" class="neuron " style="animation-delay:-3.50s;animation-duration:5.03s"/>
-<circle cx="892" cy="321" r="2.7" class="neuron " style="animation-delay:-0.83s;animation-duration:3.52s"/>
-<circle cx="958" cy="339" r="1.7" class="neuron purple" style="animation-delay:-0.36s;animation-duration:4.50s"/>
-<circle cx="1034" cy="307" r="2.2" class="neuron " style="animation-delay:-0.67s;animation-duration:5.95s"/>
-<circle cx="1117" cy="312" r="2.8" class="neuron " style="animation-delay:-3.24s;animation-duration:5.24s"/>
-<circle cx="1179" cy="332" r="2.2" class="neuron " style="animation-delay:-3.85s;animation-duration:5.39s"/>
-<circle cx="31" cy="420" r="2.2" class="neuron purple" style="animation-delay:-1.81s;animation-duration:5.58s"/>
-<circle cx="79" cy="396" r="2.3" class="neuron " style="animation-delay:-1.34s;animation-duration:5.99s"/>
-<circle cx="149" cy="399" r="2.9" class="neuron " style="animation-delay:-0.57s;animation-duration:3.48s"/>
-<circle cx="268" cy="405" r="3.5" class="neuron " style="animation-delay:-0.26s;animation-duration:5.05s"/>
-<circle cx="332" cy="417" r="2.4" class="neuron purple" style="animation-delay:-0.53s;animation-duration:3.81s"/>
-<circle cx="406" cy="417" r="3.6" class="neuron " style="animation-delay:-0.70s;animation-duration:3.21s"/>
-<circle cx="471" cy="403" r="3.3" class="neuron " style="animation-delay:-1.14s;animation-duration:5.45s"/>
-<circle cx="571" cy="436" r="3.3" class="neuron " style="animation-delay:-0.81s;animation-duration:3.76s"/>
-<circle cx="632" cy="396" r="2.1" class="neuron purple" style="animation-delay:-3.76s;animation-duration:5.06s"/>
-<circle cx="709" cy="408" r="3.1" class="neuron " style="animation-delay:-0.02s;animation-duration:3.73s"/>
-<circle cx="779" cy="408" r="1.7" class="neuron " style="animation-delay:-2.97s;animation-duration:3.97s"/>
-<circle cx="865" cy="425" r="3.1" class="neuron " style="animation-delay:-3.05s;animation-duration:4.26s"/>
-<circle cx="954" cy="415" r="3.2" class="neuron purple" style="animation-delay:-1.08s;animation-duration:5.55s"/>
-<circle cx="1006" cy="410" r="1.6" class="neuron " style="animation-delay:-0.70s;animation-duration:5.32s"/>
-<circle cx="1090" cy="410" r="3.3" class="neuron " style="animation-delay:-2.18s;animation-duration:3.10s"/>
-<circle cx="1176" cy="412" r="3.1" class="neuron " style="animation-delay:-0.19s;animation-duration:4.72s"/></g>
-<ellipse cx="600" cy="220" rx="425" ry="200" fill="url(#veil)"/>
-<g transform="translate(0 50)" text-anchor="middle" font-family="system-ui,Segoe UI,Arial,sans-serif" paint-order="stroke fill" stroke="#060c1e" stroke-width="3" stroke-linejoin="round">
-<text x="600" y="76" fill="#67e8f9" font-family="monospace" font-size="17" font-weight="600" letter-spacing="4">SOFTWARE DEVELOPER</text>
-<text x="600" y="158" fill="#f4f8ff" font-size="72" font-weight="750" letter-spacing="-2">David Balbi</text>
-<rect x="537" y="183" width="126" height="3" stroke="none" rx="1.5" fill="url(#accent)"/>
-<g class="role first" opacity="1">
-<animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.19;0.2;1" dur="25s" begin="0s" repeatCount="indefinite"/>
-<text clip-path="url(#roleclip0)" x="600" y="235" fill="#a5f3fc" font-family="monospace" font-size="23">Full Stack Developer</text>
+<g clip-path="url(#clip)">
+  <rect width="1200" height="340" fill="url(#bg)"/>
+  <rect width="1200" height="340" fill="url(#grid)"/>
+  <ellipse class="halo" cx="180" cy="148" rx="320" ry="235" fill="url(#halo)"/>
+  <ellipse class="halo" cx="1100" cy="210" rx="300" ry="240" fill="url(#halo)"/>
+  <g class="trace">
+    <path id="a" d="M-20 42H110L158 90H245L278 57H389"/>
+    <path id="b" d="M-20 130H75L128 183H229L260 214H308"/>
+    <path id="c" d="M-20 298H111L157 252H205L234 282H355"/>
+    <path id="d" d="M1220 43H1105L1058 90H973L941 58H824"/>
+    <path id="e" d="M1220 142H1130L1086 186H1007L974 219H897"/>
+    <path id="f" d="M1220 300H1087L1038 251H993L955 289H850"/>
+    <path d="M74 0V22L110 58V94M166 340V307L194 279M1134 0V26L1105 55M1104 340V310L1078 284M0 223H42L75 256V340M1200 225H1160L1127 258V340"/>
+  </g>
+  <g>
+    <path class="signal" stroke="#2dd4bf" d="M-20 42H110L158 90H245L278 57H389"/>
+    <path class="signal s2" stroke="#60a5fa" d="M-20 130H75L128 183H229L260 214H308"/>
+    <path class="signal s3" stroke="#22d3ee" d="M-20 298H111L157 252H205L234 282H355"/>
+    <path class="signal s4" stroke="#22d3ee" d="M1220 43H1105L1058 90H973L941 58H824"/>
+    <path class="signal s3" stroke="#60a5fa" d="M1220 142H1130L1086 186H1007L974 219H897"/>
+    <path class="signal s2" stroke="#2dd4bf" d="M1220 300H1087L1038 251H993L955 289H850"/>
+  </g>
+  <g filter="url(#glow)">
+    <circle class="node" cx="389" cy="57" r="3.5"/><circle class="node n2" cx="308" cy="214" r="3.5"/>
+    <circle class="node n3" cx="355" cy="282" r="3.5"/><circle class="node n2" cx="824" cy="58" r="3.5"/>
+    <circle class="node n3" cx="897" cy="219" r="3.5"/><circle class="node" cx="850" cy="289" r="3.5"/>
+  </g>
+  <g text-anchor="middle" font-family="system-ui,Segoe UI,Arial,sans-serif">
+    <text x="600" y="76" fill="#66d9df" font-family="monospace" font-size="19" font-weight="600" letter-spacing="3">&lt; SOFTWARE DEVELOPER /&gt;</text>
+    <text x="600" y="161" fill="#f4f8ff" font-size="72" font-weight="750" letter-spacing="-2">David Balbi</text>
+    <rect x="528" y="181" width="144" height="3" rx="1.5" fill="url(#accent)"/>
+    <g class="typing-role" opacity="1">
+      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.19;0.20;1" dur="25s" begin="0s" repeatCount="indefinite"/>
+      <text clip-path="url(#typing0)" x="600" y="222" font-family="monospace" font-size="23" fill="#c1e4f2">Full Stack Developer</text>
+    </g>
+    <g class="typing-role" opacity="0">
+      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.19;0.20;1" dur="25s" begin="5s" repeatCount="indefinite"/>
+      <text clip-path="url(#typing1)" x="600" y="222" font-family="monospace" font-size="23" fill="#c1e4f2">Backend Developer</text>
+    </g>
+    <g class="typing-role" opacity="0">
+      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.19;0.20;1" dur="25s" begin="10s" repeatCount="indefinite"/>
+      <text clip-path="url(#typing2)" x="600" y="222" font-family="monospace" font-size="23" fill="#c1e4f2">Inteligencia Artificial</text>
+    </g>
+    <g class="typing-role" opacity="0">
+      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.19;0.20;1" dur="25s" begin="15s" repeatCount="indefinite"/>
+      <text clip-path="url(#typing3)" x="600" y="222" font-family="monospace" font-size="23" fill="#c1e4f2">Software Testing &amp; QA</text>
+    </g>
+    <g class="typing-role" opacity="0">
+      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.19;0.20;1" dur="25s" begin="20s" repeatCount="indefinite"/>
+      <text clip-path="url(#typing4)" x="600" y="222" font-family="monospace" font-size="23" fill="#c1e4f2">Profesor de Informática</text>
+    </g>
+    <text class="typing-static" x="600" y="222" font-size="25" font-weight="500" fill="#c1e4f2">Full Stack Developer</text>
+    <text x="600" y="267" font-size="18" fill="#a5bdd5">Tandil, Buenos Aires · Argentina</text>
+  </g>
+  <rect x=".75" y=".75" width="1198.5" height="338.5" rx="19" fill="none" stroke="#427d9c" stroke-opacity=".7" stroke-width="1.5"/>
 </g>
-<g class="role " opacity="0">
-<animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.19;0.2;1" dur="25s" begin="5s" repeatCount="indefinite"/>
-<text clip-path="url(#roleclip1)" x="600" y="235" fill="#a5f3fc" font-family="monospace" font-size="23">Backend Developer</text>
-</g>
-<g class="role " opacity="0">
-<animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.19;0.2;1" dur="25s" begin="10s" repeatCount="indefinite"/>
-<text clip-path="url(#roleclip2)" x="600" y="235" fill="#a5f3fc" font-family="monospace" font-size="23">Inteligencia Artificial</text>
-</g>
-<g class="role " opacity="0">
-<animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.19;0.2;1" dur="25s" begin="15s" repeatCount="indefinite"/>
-<text clip-path="url(#roleclip3)" x="600" y="235" fill="#a5f3fc" font-family="monospace" font-size="23">Software Testing &amp; QA</text>
-</g>
-<g class="role " opacity="0">
-<animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.19;0.2;1" dur="25s" begin="20s" repeatCount="indefinite"/>
-<text clip-path="url(#roleclip4)" x="600" y="235" fill="#a5f3fc" font-family="monospace" font-size="23">Profesor de Informática</text>
-</g>
-<text class="static-role" x="600" y="235" fill="#a5f3fc" font-family="monospace" font-size="23">Full Stack Developer</text>
-<text x="600" y="280" fill="#a0b4cf" font-size="18">Tandil, Buenos Aires · Argentina</text>
-</g>
-</g>
-<rect x=".75" y=".75" width="1198.5" height="438.5" rx="19" fill="none" stroke="#33587c" stroke-opacity=".8" stroke-width="1.5"/>
 </svg>
