@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/profile-banner.svg" alt="David Balbi — Full Stack Developer · Backend · Inteligencia Artificial" width="100%" />
+<img src="./assets/circuit-lines-typing.svg" alt="David Balbi — Full Stack Developer · Backend · Inteligencia Artificial" width="100%" />
 
 **Técnico Superior en Programación · Estudiante de Ingeniería · Profesor de Informática**
 
